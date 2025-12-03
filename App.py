@@ -336,14 +336,6 @@ with col3:
         st.session_state.show_history = not st.session_state.show_history
         st.rerun()
 
-# INTRO SECTION
-st.markdown("""
-<div class="welcome-section">
-    <h3>✨ Welcome to Food Lens!</h3>
-    <p style="font-family: 'Harrington', cursive;">Simply upload a photo of your meal, and our AI will instantly analyze its nutritional value. Get detailed insights into calories, health benefits, and macros to help you make smarter food choices every day.</p>
-</div>
-""", unsafe_allow_html=True)
-
 # UPLOAD SECTION
 col1, col2, col3 = st.columns([1, 3, 1])
 
