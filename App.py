@@ -264,7 +264,7 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 def analyze_food_with_gemini(image_bytes, api_key):
     try:
         client = genai.Client(api_key=api_key)
-        model_name = "gemini-2.0-flash"
+        model_name = "gemini-flash-lite-latest"
 
         prompt = """
         First check if this image contains food. If not, return:
